@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BOCA ABERTA — hambúrgueres, lanches e sabores preparados para satisfazer. Faça a sua encomenda pelo WhatsApp.">
+  <title>BOCA ABERTA | Para a Mordida Certa</title>
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      var theme = localStorage.getItem("bocaAbertaTheme");
+      if (!theme) theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span><i class="fa-solid fa-location-dot"></i> Zango 0, Condomínio Vida Pacífica, Zona 2</span><div><a href="tel:+244937838987"><i class="fa-solid fa-phone"></i> 937 838 987</a><a href="https://wa.me/244937838987" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div></div></div>
+  <header class="header"><nav class="nav container" aria-label="Navegação principal">
+    <a class="brand" href="index.html" aria-label="BOCA ABERTA — início"><img src="assets/images/logo.png" alt="Logótipo BOCA ABERTA"><span class="brand-text">BOCA ABERTA<small>PARA A MORDIDA CERTA</small></span></a>
+    <div class="nav-links"><a class="active" href="index.html">Início</a><a href="menu.html">Menu</a><a href="sobre.html">Sobre nós</a><a href="contactos.html">Contactos</a></div>
+    <div class="nav-actions"><button class="icon-button theme-toggle" type="button" aria-label="Ativar modo noturno"><i class="fa-solid fa-moon"></i></button><button class="icon-button menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button><a class="cart-button" href="encomendas.html" aria-label="Abrir carrinho"><i class="fa-solid fa-basket-shopping"></i><span class="cart-count">0</span></a><a class="btn btn-red" href="encomendas.html">FAZER ENCOMENDA</a></div>
+  </nav></header>
+
+  <main>
+    <section class="hero"><div class="container"><div class="hero-content"><span class="eyebrow">Sabores que conquistam</span><h1>ESTÁS PRONTO PARA A <span>MORDIDA CERTA?</span></h1><p>Os sabores que conquistam o teu paladar estão aqui. Descobre os nossos hambúrgueres, lanches e muito mais.</p><div class="hero-actions"><a class="btn btn-red" href="menu.html">EXPLORAR MENU <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-outline" style="border-color:white;color:white" href="encomendas.html">FAZER ENCOMENDA</a></div></div></div></section>
+
+    <section class="section"><div class="container"><div class="section-head"><span class="eyebrow">As escolhas favoritas</span><h2 class="section-title">PRODUTOS MAIS VENDIDOS</h2></div><div class="featured-grid" id="featuredGrid"></div></div></section>
+
+    <section class="section" style="padding-top:0"><div class="container"><div class="section-head"><span class="eyebrow">Tudo o que tens a desejar</span><h2 class="section-title">CATEGORIAS DO MENU</h2></div><div class="category-grid">
+      <a class="category-card" href="menu.html"><i class="fa-solid fa-burger"></i><span>Hambúrgueres</span></a>
+      <a class="category-card" href="menu.html"><i class="fa-solid fa-hotdog"></i><span>Lanches</span></a>
+      <a class="category-card" href="menu.html"><i class="fa-solid fa-mug-hot"></i><span>Bebidas</span></a>
+      <a class="category-card" href="menu.html"><i class="fa-solid fa-cookie-bite"></i><span>Extras</span></a>
+      <a class="category-card" href="menu.html"><i class="fa-solid fa-bowl-food"></i><span>Fahitas</span></a>
+      <a class="category-card" href="menu.html"><i class="fa-solid fa-ice-cream"></i><span>Gelados</span></a>
+    </div></div></section>
+
+    <section class="section split-section"><div class="container split"><div class="split-image"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=1100&q=85" alt="Hambúrguer preparado na BOCA ABERTA" loading="lazy"></div><div class="split-copy"><span class="eyebrow">BOCA ABERTA</span><h2 class="section-title">MAIS QUE HAMBÚRGUERES</h2><p class="lead">Uma experiência de sabor feita para acompanhar bons momentos. Qualidade, combinação e aquele toque especial em cada mordida.</p><ul class="check-list"><li><i class="fa-solid fa-circle-check"></i>Sabores marcantes</li><li><i class="fa-solid fa-circle-check"></i>Produtos preparados com atenção</li><li><i class="fa-solid fa-circle-check"></i>Encomenda simples pelo WhatsApp</li></ul><a class="btn btn-blue" href="sobre.html">CONHECER A NOSSA HISTÓRIA</a></div></div></section>
+
+    <section class="delivery-strip"><h2>SABORES À TUA PORTA</h2><p>Escolhe entrega ou levantamento e envia a tua encomenda pelo WhatsApp.</p><a class="btn btn-red" href="encomendas.html"><i class="fa-brands fa-whatsapp"></i> ENCOMENDAR AGORA</a></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-grid">
+    <div><div class="footer-brand"><img src="assets/images/logo.png" alt="BOCA ABERTA"><strong style="margin-left:10px">BOCA ABERTA</strong></div><p>PARA A MORDIDA CERTA.</p></div>
+    <div class="footer-links"><h3>NAVEGAÇÃO</h3><a href="index.html">Início</a><a href="menu.html">Menu</a><a href="sobre.html">Sobre nós</a><a href="contactos.html">Contactos</a></div>
+    <div><h3>CONTACTOS</h3><p>Zango 0, Condomínio Vida Pacífica, Zona 2</p><p><a href="tel:+244937838987">937 838 987</a></p></div>
+    <div><h3>HORÁRIO</h3><p>Segunda-feira a Domingo<br>08h00 às 22h00</p></div>
+  </div><div class="copyright"><div class="container">© 2026 BOCA ABERTA. Todos os direitos reservados.</div></div></footer>
+  <a class="whatsapp-float" href="https://wa.me/244937838987" target="_blank" rel="noopener" aria-label="Contactar pelo WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <script src="js/menu.js"></script><script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const featured = ["bocaAberta", "gocaSemJuizo", "semVergonha", "mataFome"];
+      const container = document.getElementById("featuredGrid");
+      container.innerHTML = featured.map(id => {
+        const product = window.BOCA_PRODUCTS[id];
+        return `<article class="product-card"><div class="product-card-image"><img src="${product.image}" alt="${product.name}" loading="lazy"></div><div class="product-card-body"><h3>${product.name}</h3><p>${product.description}</p><div class="product-footer"><span class="price">${formatKz(product.price)}</span><button class="add-button" type="button" aria-label="Adicionar ${product.name}" data-featured-add="${product.id}"><i class="fa-solid fa-plus"></i></button></div></div></article>`;
+      }).join("");
+      container.querySelectorAll("[data-featured-add]").forEach(button => {
+        button.addEventListener("click", () => addToCart(button.dataset.featuredAdd));
+      });
+    });
+  </script>
+</body>
+</html>
